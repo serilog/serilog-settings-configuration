@@ -1,7 +1,7 @@
 # Serilog.Settings.Configuration [![Build status](https://github.com/serilog/serilog-settings-configuration/actions/workflows/publish.yml/badge.svg?branch=dev)](https://github.com/serilog/serilog-settings-configuration/actions/workflows/publish.yml)&nbsp;[![NuGet Version](http://img.shields.io/nuget/v/Serilog.Settings.Configuration.svg?style=flat)](https://www.nuget.org/packages/Serilog.Settings.Configuration/)
 
 > [!IMPORTANT]
-> _Serilog.Settings.Configuration development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+> _Serilog.Settings.Configuration_ development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
 >
 > [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Settings.Configuration/README.md)
 
