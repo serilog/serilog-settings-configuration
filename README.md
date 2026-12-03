@@ -1,5 +1,10 @@
 # Serilog.Settings.Configuration [![Build status](https://github.com/serilog/serilog-settings-configuration/actions/workflows/publish.yml/badge.svg?branch=dev)](https://github.com/serilog/serilog-settings-configuration/actions/workflows/publish.yml)&nbsp;[![NuGet Version](http://img.shields.io/nuget/v/Serilog.Settings.Configuration.svg?style=flat)](https://www.nuget.org/packages/Serilog.Settings.Configuration/)
 
+> [!IMPORTANT]
+> _Serilog.Settings.Configuration development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Settings.Configuration/README.md)
+
 A Serilog settings provider that reads from [Microsoft.Extensions.Configuration](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-3.1) sources, including .NET Core's `appsettings.json` file.
 
 By default, configuration is read from the `Serilog` section that should be at the **top level** of the configuration file.
